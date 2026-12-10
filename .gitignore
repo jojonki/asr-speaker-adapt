@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+# data and models
+*.wav
+*.tar
+*.tar.gz
+*.nemo
+*.onnx
+*.data
+data/
+models/
+runs/
+results*.json
